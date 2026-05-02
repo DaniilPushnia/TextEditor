@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SmartTextEditor.Tests/SmartTextEditor.Tests.csproj" Id="9cdbc38a-b83c-4bf6-87b2-aee390eb9672" />
+  <Project Path="SmartTextEditor/SmartTextEditor.csproj" />
+</Solution>
